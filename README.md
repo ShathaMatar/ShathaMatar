@@ -1,16 +1,29 @@
-## Hi there 👋
+<h2 align="center">Hi 👋, I’m Shatha</h2>
 
-<!--
-**ShathaMatar/ShathaMatar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌸 About me
 
-Here are some ideas to get you started:
+- 🗄️ I enjoy designing and managing databases
+- 💻 I build with Java and web technologies
+- 🤖 I’m interested in Artificial Intelligence and Machine Learning
+- ✨ Focusing on writing clean code, strong engineering standards, and system scalability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="sql.svg" alt="SQL" title="SQL" width="48" height="48">
+  <img src="plsql.svg" alt="PL/SQL" title="PL/SQL" width="48" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="48" height="48">
+</p>
+
+<h2 align="center">Contribution Activity</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg">
+  <img alt="Contribution activity game" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg" width="100%">
+</picture>
