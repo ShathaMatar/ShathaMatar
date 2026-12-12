@@ -14,8 +14,6 @@
   <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48">
-  <img src="sql.svg" alt="SQL" title="SQL" width="48" height="48">
-  <img src="plsql.svg" alt="PL/SQL" title="PL/SQL" width="48" height="48">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="48" height="48">
