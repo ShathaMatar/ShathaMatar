@@ -21,7 +21,6 @@
 
 <h2 align="center">Contribution Activity</h2>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg">
-  <img alt="Contribution activity game" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg" width="100%">
-</picture>
+<p align="center">
+  <img alt="Contribution activity game" src="https://raw.githubusercontent.com/ShathaMatar/ShathaMatar/output/pacman-contribution-graph.svg?v=3" width="100%">
+</p>
