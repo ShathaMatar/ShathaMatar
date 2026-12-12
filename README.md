@@ -1,6 +1,6 @@
 <h2 align="center">Hi 👋, I’m Shatha</h2>
 
-## 🌸 About me
+## 👾 About me
 
 - 🗄️ I enjoy designing and managing databases
 - 💻 I build with Java and web technologies
@@ -17,6 +17,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="48" height="48">
   <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="48" height="48">
+</p>
+
+<h2 align="center">Contributions</h2>
+
+<p align="center">
+  <img alt="3D contributions" src="./profile-3d-contrib/profile-night-view.svg" width="100%">
 </p>
 
 <h2 align="center">Contribution Activity</h2>
