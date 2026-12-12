@@ -22,5 +22,9 @@
 <h2 align="center">Contribution Activity</h2>
 
 <p align="center">
-  <img alt="Contribution activity game" src="https://raw.githubusercontent.com/ShathaMatar/ShathaMatar/output/pacman-contribution-graph.svg?v=3" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShathaMatar/ShathaMatar/output/pacman-contribution-graph-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShathaMatar/ShathaMatar/output/pacman-contribution-graph.svg?v=3">
+    <img alt="Contribution activity game" src="https://raw.githubusercontent.com/ShathaMatar/ShathaMatar/output/pacman-contribution-graph-dark.svg?v=3" width="100%">
+  </picture>
 </p>
